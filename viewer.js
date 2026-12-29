@@ -249,10 +249,10 @@ if (form) {
     );
 
     formFeedback.innerHTML = `
-      <div style="padding:12px 14px; border-radius:10px; background:rgba(52,211,153,0.12); border:1px solid rgba(52,211,153,0.35); color:#a7f3d0; font-size:13px;">
+      <div style="padding:12px 14px; border-radius:10px; background:rgba(255,255,255,0.08); border:1px solid rgba(217,35,46,0.65); color:#ffffff; font-size:13px;">
         <strong>Pilot details prepared for ${studio}!</strong>
         <div style="margin-top:8px; display:flex; gap:8px; flex-wrap:wrap;">
-          <a href="mailto:rijulsingh04@gmail.com?subject=${subject}&body=${body}" class="btn btn-gold btn-sm">Send via Email ↗</a>
+          <a href="mailto:rijulsingh04@gmail.com?subject=${subject}&body=${body}" class="btn btn-red btn-sm">Send via Email ↗</a>
           <a href="https://wa.me/?text=${body}" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Send via WhatsApp ↗</a>
         </div>
       </div>`;
