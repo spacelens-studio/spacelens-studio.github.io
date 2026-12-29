@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SpaceLens VR Studio — Photorealistic VR Home Walkthroughs for Interior Designers</title>
+  <meta name="description" content="Partner with SpaceLens VR Studio to give your interior design clients photorealistic Meta Quest 3S VR walkthroughs before execution begins. Starting at ₹2,000 per viewing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <!-- NAVIGATION -->
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="logo">
+        <div class="logo-mark">SL</div>
+        <div>
+          <div class="logo-text">SpaceLens VR Studio</div>
+          <div class="logo-tag">Architectural VR · India</div>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#demo">Live 360° Demo</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#pricing">Pricing Tiers</a>
+        <a href="#pilot">Book Pilot</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="#pilot" class="btn btn-gold btn-sm">Book Weekend Pilot</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="eyebrow">✦ Built for Meta Quest 3S · Zero Hardware Capex for Partners</div>
+      <h1>Let Homeowners Walk Through Their Completed Home <em>Before Execution Begins</em></h1>
+      <p class="hero-sub">
+        We partner with interior design studios, turnkey home brands, and architects across India to turn existing
+        V-Ray, Corona, Enscape, Coohom, and SketchUp designs into guided, photorealistic VR walkthroughs — starting at <strong>₹2,000 per viewing</strong>.
+      </p>
+      <div class="hero-actions">
+        <a href="#demo" class="btn btn-gold">Explore Live 360° Interior ↓</a>
+        <a href="#pilot" class="btn btn-outline">3-Demo Weekend Pilot (₹4,500)</a>
+      </div>
+
+      <div class="trust-strip">
+        <span><strong>10/10 Photorealism</strong> · Dual-Eye Stereo 360°</span>
+        <span><strong>30-Min Turnaround</strong> · Uses Your Existing Renders</span>
+        <span><strong>Guided Director Mode</strong> · Zero Controller Confusion</span>
+        <span><strong>Instant PDF BOQ</strong> · Room-Pinned Client Sign-Offs</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE LIVE 360° VR DEMO -->
+  <section class="section section-alt" id="demo">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Experience Tier 1 Photorealism Right Now</h2>
+        <p>
+          Drag to look 360° around our 3BHK showcase, jump between rooms, and toggle
+          <strong>Morning Daylight ↔ Warm Evening Cove</strong> live. Open this page inside a Meta Quest 3S Browser to step inside in full VR.
+        </p>
+      </div>
+
+      <div class="viewer-frame">
+        <div id="landing-360-canvas"></div>
+
+        <div class="viewer-overlay-top">
+          <div class="viewer-pill" id="demo-room-pill">Living Lounge · Morning Daylight</div>
+          <div style="display:flex; gap:8px; pointer-events:auto;">
+            <span class="viewer-pill" style="color:var(--gold-bright);">Drag to Look 360°</span>
+            <button type="button" id="landing-vr-btn" class="btn btn-gold btn-sm" style="display:none;">Enter Quest 3S VR</button>
+          </div>
+        </div>
+
+        <div class="viewer-overlay-bottom">
+          <div class="chip-row" id="demo-variant-chips"></div>
+          <div class="chip-row" id="demo-room-chips"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY PARTNERS CHOOSE SPACELENS -->
+  <section class="section" id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Designed to Close High-Ticket Interior Projects Faster</h2>
+        <p>Flat 2D renders hide true room scale, corridor clearances, and warm evening lighting. SpaceLens eliminates homeowner hesitation at sign-off.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon">01</div>
+          <h3>Zero Workflow Disruption</h3>
+          <p>Your designers keep using V-Ray, Corona, Enscape, Coohom, or SketchUp. One-click 360° stereo export plugs directly into our Quest 3S optimizer.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">02</div>
+          <h3>Operator "Director Mode"</h3>
+          <p>Homeowners never struggle with VR joysticks. Our operator guides them room-to-room from a tablet, swaps Daylight/Evening lighting, and pins your catalog products with live pricing.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">03</div>
+          <h3>Room-Pinned Designer Handoff</h3>
+          <p>Every client revision note is pinned to the exact room and exported as a clean PDF alongside your shortlisted products and a shareable preview link for family decision-makers.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section section-alt" id="how-it-works">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>From Designer Render to Live VR in 4 Steps</h2>
+        <p>We bring the Meta Quest 3S, sanitized hygiene kits, portable 5GHz router, and Director Mode console straight to your Experience Center.</p>
+      </div>
+
+      <div class="grid-4">
+        <div class="card">
+          <span class="tier-badge">Step 1</span>
+          <h3>Partner Uploads Assets</h3>
+          <p>Upload 360° renders or a 3D model into your private SpaceLens Partner Workspace and link your products &amp; customer.</p>
+        </div>
+        <div class="card">
+          <span class="tier-badge">Step 2</span>
+          <h3>Quest 3S Optimization</h3>
+          <p>Our pipeline auto-detects Stereo 3D depth, optimizes textures to 4K–6K 4:4:4 clarity, and verifies locked 90 FPS comfort.</p>
+        </div>
+        <div class="card">
+          <span class="tier-badge">Step 3</span>
+          <h3>Guided VR Walkthrough</h3>
+          <p>Your homeowner steps inside their future home while we guide them through every room, lighting mood, and material spec.</p>
+        </div>
+        <div class="card">
+          <span class="tier-badge">Step 4</span>
+          <h3>Instant Approval &amp; PDF</h3>
+          <p>Export a printable PDF with approved finishes, featured partner products, and room-pinned revisions right after the session.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-TIER B2B PRICING -->
+  <section class="section" id="pricing">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Simple, High-ROI B2B Pricing Tiers</h2>
+        <p>A single 3BHK interior project is worth ₹12L–₹25L. Closing just one extra homeowner pays for SpaceLens 10× over.</p>
+      </div>
+
+      <div class="grid-3">
+        <!-- Tier 1 -->
+        <article class="card card-featured">
+          <span class="tier-badge">Tier 1 · Most Popular</span>
+          <h3>Ray-Traced 360° Stereo Tour</h3>
+          <div class="price">₹2,000 <span>/ viewing</span></div>
+          <p>Fastest turnaround with 10/10 magazine-grade photorealism &amp; true binocular 3D depth on Meta Quest 3S.</p>
+          <ul class="check-list">
+            <li>Ingests V-Ray, Corona, Enscape &amp; Coohom 360° renders</li>
+            <li>Dual-Eye Stereo 3D + 1.25× Quest 3S supersampling</li>
+            <li>Live Daylight ↔ Warm Evening cross-fade toggle</li>
+            <li>Product &amp; price spec pins + PDF Revision Handoff</li>
+            <li>Same-day 30-minute turnaround</li>
+          </ul>
+          <a href="#pilot" class="btn btn-gold" style="margin-top:auto;">Start With Tier 1 Pilot</a>
+        </article>
+
+        <!-- Tier 2 -->
+        <article class="card">
+          <span class="tier-badge">Tier 2 · Interactive</span>
+          <h3>6DoF Free-Roam Walkthrough</h3>
+          <div class="price">₹8,000 <span>/ project</span></div>
+          <p>Full free-walking 3D interior where clients check physical clearances and swap finishes live in VR.</p>
+          <ul class="check-list">
+            <li>Ingests SketchUp, 3ds Max, or Blender 3D models</li>
+            <li>Free-roam 6DoF walking + comfort teleportation</li>
+            <li>Live wall paint, flooring &amp; modular shutter swaps</li>
+            <li>Interactive 2D floorplan radar + Director Mode</li>
+            <li>24-hour asset optimization &amp; PBR baking</li>
+          </ul>
+          <a href="#pilot" class="btn btn-outline" style="margin-top:auto;">Book Tier 2 Demo</a>
+        </article>
+
+        <!-- Tier 3 -->
+        <article class="card">
+          <span class="tier-badge">Tier 3 · Luxury &amp; Builders</span>
+          <h3>Real-Time Ray-Traced PCVR</h3>
+          <div class="price">₹25,000+ <span>/ project</span></div>
+          <p>Flagship real-time ray-traced VR for luxury villas, penthouses, and builder sample flats.</p>
+          <ul class="check-list">
+            <li>D5 Render / Unreal Engine 5 / Enscape VR wireless</li>
+            <li>Real-time sunlight shadows &amp; dynamic reflections</li>
+            <li>Interactive doors, drawers &amp; animated decor</li>
+            <li>Dedicated on-site VR specialist &amp; RTX rig</li>
+            <li>Monthly Experience Center Retainers from ₹30k/mo</li>
+          </ul>
+          <a href="#pilot" class="btn btn-outline" style="margin-top:auto;">Request Custom Quote</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WEEKEND PILOT & BOOKING FORM -->
+  <section class="section section-alt" id="pilot">
+    <div class="wrap">
+      <div class="pilot-box">
+        <div>
+          <span class="tier-badge" style="margin-bottom:14px;">Introductory Partner Offer</span>
+          <h2 style="font-family:var(--font-display); font-size:38px; line-height:1.15; margin-bottom:14px;">
+            Run 3 Live Client VR Demos This Weekend for ₹4,500
+          </h2>
+          <p style="color:var(--text-muted); font-size:15px; margin-bottom:20px;">
+            Zero upfront commitment. Share 3–5 equirectangular 360° renders from your current client presentations — we bring the Meta Quest 3S, disposable hygiene kits, local 5GHz router, and Director Console right to your studio.
+          </p>
+          <ul class="check-list">
+            <li>Dedicated Partner Account with your own Customer CRM &amp; Product Catalog</li>
+            <li>Fresh disposable VR hygiene mask for every homeowner</li>
+            <li>Serving Bengaluru, Mumbai, Hyderabad, Delhi NCR &amp; Pune</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="pilot-inquiry-form">
+          <div class="full">
+            <input type="text" name="studio" placeholder="Interior Studio / Company Name *" required />
+          </div>
+          <div>
+            <input type="text" name="city" placeholder="City (e.g. Bengaluru) *" required />
+          </div>
+          <div>
+            <input type="text" name="phone" placeholder="Phone / WhatsApp *" required />
+          </div>
+          <div class="full">
+            <select name="tier">
+              <option value="Weekend Pilot (3 Demos for ₹4,500)">Weekend Pilot — 3 Live Demos for ₹4,500</option>
+              <option value="Tier 1: 360° Stereo VR (₹2,000/viewing)">Tier 1 — Ray-Traced 360° Stereo (₹2,000/viewing)</option>
+              <option value="Tier 2: 6DoF Interactive (₹8,000/project)">Tier 2 — 6DoF Interactive Walkthrough (₹8,000/project)</option>
+              <option value="Monthly Experience Center Retainer (₹30,000/mo)">Experience Center Retainer (₹30,000/month)</option>
+            </select>
+          </div>
+          <div class="full">
+            <textarea name="notes" rows="3" placeholder="Tell us about your upcoming client sign-off meetings or rendering software (V-Ray, Enscape, Coohom, SketchUp)..."></textarea>
+          </div>
+          <div class="full">
+            <button type="submit" class="btn btn-gold" style="width:100%;">Request Weekend Pilot →</button>
+          </div>
+          <div class="full" id="pilot-form-feedback"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <strong style="color:var(--text);">SpaceLens VR Studio</strong> · Photorealistic Interior VR Walkthroughs
+      </div>
+      <div style="display:flex; gap:18px; flex-wrap:wrap;">
+        <a href="#demo">Live 360° Demo</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#pilot">Contact</a>
+        <a href="https://github.com/spacelens-studio" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./viewer.js"></script>
+</body>
+</html>
